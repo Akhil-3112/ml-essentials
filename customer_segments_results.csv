@@ -1,0 +1,201 @@
+CustomerID,AnnualIncome_k,SpendingScore,Segment,SegmentName
+1,80.5,23.7,2,Savers (win them over)
+2,77.3,20.9,2,Savers (win them over)
+3,81.2,19.4,2,Savers (win them over)
+4,85.6,18.5,2,Savers (win them over)
+5,76.8,12.6,2,Savers (win them over)
+6,76.8,16.4,2,Savers (win them over)
+7,85.9,17.7,2,Savers (win them over)
+8,81.8,25.3,2,Savers (win them over)
+9,75.7,21.7,2,Savers (win them over)
+10,80.7,11.2,2,Savers (win them over)
+11,75.7,21.6,2,Savers (win them over)
+12,75.7,18.1,2,Savers (win them over)
+13,79.2,16.6,2,Savers (win them over)
+14,68.4,23.1,2,Savers (win them over)
+15,69.4,25.2,2,Savers (win them over)
+16,75.2,24.7,2,Savers (win them over)
+17,72.9,15.8,2,Savers (win them over)
+18,79.6,18.5,2,Savers (win them over)
+19,73.5,21.7,2,Savers (win them over)
+20,70.9,24.9,2,Savers (win them over)
+21,85.3,17.6,2,Savers (win them over)
+22,76.9,19.1,2,Savers (win them over)
+23,78.3,14.5,2,Savers (win them over)
+24,70.9,14.0,2,Savers (win them over)
+25,75.3,24.1,2,Savers (win them over)
+26,78.6,26.8,2,Savers (win them over)
+27,72.2,19.6,2,Savers (win them over)
+28,79.9,25.0,2,Savers (win them over)
+29,75.0,21.8,2,Savers (win them over)
+30,76.5,16.8,2,Savers (win them over)
+31,75.0,21.8,2,Savers (win them over)
+32,87.3,27.7,2,Savers (win them over)
+33,77.9,19.8,2,Savers (win them over)
+34,72.7,27.8,2,Savers (win them over)
+35,82.1,6.9,2,Savers (win them over)
+36,71.9,24.1,2,Savers (win them over)
+37,79.0,20.4,2,Savers (win them over)
+38,68.2,18.5,2,Savers (win them over)
+39,71.4,20.5,2,Savers (win them over)
+40,79.0,10.1,2,Savers (win them over)
+41,29.9,83.0,0,Young Spenders
+42,32.8,74.5,0,Young Spenders
+43,38.4,86.0,0,Young Spenders
+44,28.4,72.0,0,Young Spenders
+45,27.0,81.9,0,Young Spenders
+46,28.5,90.0,0,Young Spenders
+47,35.6,74.0,0,Young Spenders
+48,32.6,76.2,0,Young Spenders
+49,28.4,79.5,0,Young Spenders
+50,33.6,76.5,0,Young Spenders
+51,31.5,71.2,0,Young Spenders
+52,35.8,79.3,0,Young Spenders
+53,27.5,73.7,0,Young Spenders
+54,29.4,81.4,0,Young Spenders
+55,29.0,74.4,0,Young Spenders
+56,23.7,86.7,0,Young Spenders
+57,32.5,75.1,0,Young Spenders
+58,32.3,77.4,0,Young Spenders
+59,31.0,83.1,0,Young Spenders
+60,29.8,72.8,0,Young Spenders
+61,23.9,80.1,0,Young Spenders
+62,28.9,85.5,0,Young Spenders
+63,29.3,71.0,0,Young Spenders
+64,27.0,79.9,0,Young Spenders
+65,30.2,80.3,0,Young Spenders
+66,33.0,82.9,0,Young Spenders
+67,40.4,72.8,0,Young Spenders
+68,31.9,72.4,0,Young Spenders
+69,32.3,81.6,0,Young Spenders
+70,30.6,80.5,0,Young Spenders
+71,21.4,80.3,0,Young Spenders
+72,30.9,80.7,0,Young Spenders
+73,31.3,75.6,0,Young Spenders
+74,43.3,80.2,0,Young Spenders
+75,30.0,80.5,0,Young Spenders
+76,32.5,75.4,0,Young Spenders
+77,30.8,88.3,0,Young Spenders
+78,25.2,81.4,0,Young Spenders
+79,36.7,73.0,0,Young Spenders
+80,34.8,82.3,0,Young Spenders
+81,81.1,83.8,3,Premium (VIP - target!)
+82,89.9,84.8,3,Premium (VIP - target!)
+83,91.8,87.4,3,Premium (VIP - target!)
+84,81.9,87.3,3,Premium (VIP - target!)
+85,90.8,75.1,3,Premium (VIP - target!)
+86,88.1,77.3,3,Premium (VIP - target!)
+87,90.1,84.6,3,Premium (VIP - target!)
+88,95.5,84.6,3,Premium (VIP - target!)
+89,84.8,84.6,3,Premium (VIP - target!)
+90,82.2,100.0,3,Premium (VIP - target!)
+91,81.6,84.9,3,Premium (VIP - target!)
+92,81.9,87.7,3,Premium (VIP - target!)
+93,85.6,86.8,3,Premium (VIP - target!)
+94,87.7,85.3,3,Premium (VIP - target!)
+95,87.4,80.4,3,Premium (VIP - target!)
+96,90.1,85.8,3,Premium (VIP - target!)
+97,86.1,78.1,3,Premium (VIP - target!)
+98,93.3,80.8,3,Premium (VIP - target!)
+99,84.7,79.6,3,Premium (VIP - target!)
+100,99.6,82.4,3,Premium (VIP - target!)
+101,89.1,93.6,3,Premium (VIP - target!)
+102,81.7,72.7,3,Premium (VIP - target!)
+103,80.6,85.4,3,Premium (VIP - target!)
+104,88.4,73.9,3,Premium (VIP - target!)
+105,84.9,79.6,3,Premium (VIP - target!)
+106,89.6,87.4,3,Premium (VIP - target!)
+107,88.4,82.3,3,Premium (VIP - target!)
+108,85.6,76.6,3,Premium (VIP - target!)
+109,81.8,78.4,3,Premium (VIP - target!)
+110,78.4,85.4,3,Premium (VIP - target!)
+111,83.8,78.3,3,Premium (VIP - target!)
+112,90.3,83.1,3,Premium (VIP - target!)
+113,87.1,82.2,3,Premium (VIP - target!)
+114,79.8,78.7,3,Premium (VIP - target!)
+115,86.9,92.7,3,Premium (VIP - target!)
+116,87.9,85.2,3,Premium (VIP - target!)
+117,81.6,71.9,3,Premium (VIP - target!)
+118,86.8,82.9,3,Premium (VIP - target!)
+119,86.3,78.7,3,Premium (VIP - target!)
+120,80.3,86.3,3,Premium (VIP - target!)
+121,26.0,30.6,4,Budget
+122,29.4,33.3,4,Budget
+123,32.5,37.9,4,Budget
+124,34.3,23.8,4,Budget
+125,24.0,40.7,4,Budget
+126,28.3,20.2,4,Budget
+127,27.6,29.2,4,Budget
+128,26.7,32.9,4,Budget
+129,38.8,31.4,4,Budget
+130,32.0,26.9,4,Budget
+131,23.7,29.0,4,Budget
+132,34.6,27.5,4,Budget
+133,40.6,27.1,4,Budget
+134,35.2,34.2,4,Budget
+135,22.4,31.8,4,Budget
+136,27.6,26.5,4,Budget
+137,36.3,34.5,4,Budget
+138,26.5,31.5,4,Budget
+139,32.2,34.1,4,Budget
+140,33.9,33.1,4,Budget
+141,25.4,25.9,4,Budget
+142,29.7,27.2,4,Budget
+143,15.0,33.7,4,Budget
+144,24.9,33.1,4,Budget
+145,28.7,29.9,4,Budget
+146,23.8,30.6,4,Budget
+147,38.2,36.4,4,Budget
+148,22.8,27.0,4,Budget
+149,27.8,32.7,4,Budget
+150,30.7,29.0,4,Budget
+151,37.2,28.9,4,Budget
+152,22.8,35.5,4,Budget
+153,35.8,34.1,4,Budget
+154,30.1,34.1,4,Budget
+155,25.1,36.5,4,Budget
+156,32.3,30.1,4,Budget
+157,31.0,33.4,4,Budget
+158,27.0,28.4,4,Budget
+159,30.3,31.6,4,Budget
+160,28.1,29.3,4,Budget
+161,55.5,52.6,1,Average
+162,58.0,57.7,1,Average
+163,50.9,49.5,1,Average
+164,65.5,52.0,1,Average
+165,50.0,53.5,1,Average
+166,48.9,48.0,1,Average
+167,60.8,51.1,1,Average
+168,59.0,50.1,1,Average
+169,58.1,50.5,1,Average
+170,58.1,46.1,1,Average
+171,54.9,50.1,1,Average
+172,50.5,52.5,1,Average
+173,55.4,57.3,1,Average
+174,51.6,54.8,1,Average
+175,59.9,60.8,1,Average
+176,54.3,46.2,1,Average
+177,50.9,54.4,1,Average
+178,53.4,50.9,1,Average
+179,57.1,60.9,1,Average
+180,52.2,46.0,1,Average
+181,50.9,45.8,1,Average
+182,56.2,47.0,1,Average
+183,56.2,39.4,1,Average
+184,52.5,47.4,1,Average
+185,52.6,46.2,1,Average
+186,56.2,50.8,1,Average
+187,47.8,51.7,1,Average
+188,48.0,59.4,1,Average
+189,51.4,54.8,1,Average
+190,53.9,47.1,1,Average
+191,56.6,45.5,1,Average
+192,62.4,52.5,1,Average
+193,59.3,43.4,1,Average
+194,54.2,59.2,1,Average
+195,54.9,55.9,1,Average
+196,50.0,47.7,1,Average
+197,54.9,41.4,1,Average
+198,53.6,56.8,1,Average
+199,56.6,49.4,1,Average
+200,50.9,56.2,1,Average
